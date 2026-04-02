@@ -1,0 +1,29 @@
+Date,Amount (USD),Txn Type,Sender Name,Sender Country,Receiver Name,Receiver Country,Customer Type,KYC Status,Freq (30d),Account Age,Notes
+12/01/2025,1200.0,POS/Card Transaction,Maria Santos,Portugal,Zara Portugal Lda,Portugal,Individual,Fully Verified,1 time,3+ years,Regular retail purchase
+14/01/2025,850.0,ACH/SEPA Transfer,James Whitfield,United Kingdom,Amazon UK,United Kingdom,Individual,Fully Verified,2-4 times,3+ years,Monthly subscription payments
+15/01/2025,3200.0,Wire Transfer,TechNova GmbH,Germany,AWS Europe Services,Germany,Corporate,Fully Verified,2-4 times,3+ years,Cloud infrastructure invoice
+17/01/2025,500.0,ACH/SEPA Transfer,Luisa Ferreira,Portugal,Luisa Ferreira,Spain,Individual,Fully Verified,1 time,1-3 years,Personal transfer to family
+20/01/2025,2100.0,Wire Transfer,Oakridge Consulting Ltd,United Kingdom,Deloitte UK LLP,United Kingdom,Small Business,Fully Verified,2-4 times,3+ years,Professional services retainer
+22/01/2025,680.0,POS/Card Transaction,Fatima Al-Rashid,UAE,ADNOC Retail,UAE,Individual,Fully Verified,2-4 times,1-3 years,Fuel and groceries
+25/01/2025,1800.0,Cheque Deposit,Pierre Dubois,France,Pierre Dubois,France,Individual,Fully Verified,1 time,3+ years,Rental income cheque
+02/02/2025,7500.0,Wire Transfer,Bright Futures NGO,Nigeria,UNICEF Fund Account,United States,NGO / Charity,Partially Verified,2-4 times,1-3 years,Donor fund disbursement — awaiting updated board docs
+05/02/2025,4800.0,International Transfer,Chen Wei Trading Co,China,Chen Wei Trading Co,Hong Kong,Corporate,Partially Verified,5-10 times,1-3 years,Inter-company transfer — beneficial owner unconfirmed
+07/02/2025,6200.0,Wire Transfer,Adewale Okafor,Nigeria,Adewale Okafor,United Kingdom,Individual,Fully Verified,5-10 times,6-12 months,Remittance — purpose stated as business income
+10/02/2025,3900.0,Cash Deposit,Marco Ricci,Italy,Marco Ricci,Italy,Individual,Partially Verified,5-10 times,< 6 months,Multiple small cash deposits — account recently opened
+12/02/2025,5500.0,Crypto Exchange,Hiroshi Tanaka,Japan,Binance Japan,Singapore,Individual,Fully Verified,2-4 times,1-3 years,Crypto liquidation — source of funds letter received
+14/02/2025,8100.0,International Transfer,Abubakar Musa & Sons,Nigeria,First Bank Nigeria,Nigeria,Small Business,Partially Verified,2-4 times,6-12 months,Import payment — shipping docs pending
+18/02/2025,4200.0,Wire Transfer,Evgeny Petrov,Russia,Evgeny Petrov,Germany,Individual,Pending Re-verification,1 time,3+ years,KYC refresh overdue since sanctions regime update
+03/03/2025,9400.0,Cash Deposit,Olumide Adeyemi,Nigeria,Olumide Adeyemi,Nigeria,Individual,Partially Verified,10+ times,< 6 months,"7 cash deposits between $8,500-$9,400 in 30 days — structuring pattern suspected"
+05/03/2025,9200.0,Cash Deposit,Olumide Adeyemi,Nigeria,Olumide Adeyemi,Nigeria,Individual,Partially Verified,10+ times,< 6 months,"Continued structuring — same depositor, rounded amounts"
+07/03/2025,8900.0,Cash Deposit,Olumide Adeyemi,Nigeria,Olumide Adeyemi,Nigeria,Individual,Partially Verified,10+ times,< 6 months,Third near-threshold deposit this week — SAR consideration required
+10/03/2025,15000.0,International Transfer,Meridian Capital Ltd,Cayman Islands,Pinnacle Assets SA,British Virgin Islands,Shell Company / Holding,Not Verified,5-10 times,1-3 years,Offshore-to-offshore layering — no clear commercial rationale
+13/03/2025,22000.0,Wire Transfer,Senator James Okolie,Nigeria,Westbrook Properties Ltd,United Kingdom,PEP (Politically Exposed),Partially Verified,2-4 times,6-12 months,PEP purchasing UK real estate — EDD not yet completed
+17/03/2025,11500.0,Crypto Exchange,Unknown Counterparty,Panama,OKX Exchange,Panama,Individual,Not Verified,5-10 times,< 6 months,Crypto purchase — customer unable to explain source of funds
+20/03/2025,18000.0,Cash Withdrawal,Atlas Trading FZCO,UAE,Atlas Trading FZCO,UAE,Shell Company / Holding,Partially Verified,10+ times,6-12 months,Large recurring cash withdrawals — no matching inflows on account
+02/04/2025,45000.0,Wire Transfer,Caspian Bridge LLC,Russia,Goldstream Holdings Ltd,Cayman Islands,Shell Company / Holding,Not Verified,10+ times,< 6 months,Russian-linked entity wiring to Cayman shell — SDN list check flagged partial match
+05/04/2025,75000.0,International Transfer,Pars Industrial Group,Iran,Frontline Trading DMCC,UAE,Corporate,Not Verified,5-10 times,< 6 months,Iran-linked entity — OFAC sanctioned jurisdiction — IMMEDIATE ESCALATION REQUIRED
+08/04/2025,32000.0,Crypto Exchange,DarkNode Wallet User,Belarus,Tornado Cash Protocol,North Korea,Individual,Not Verified,10+ times,< 6 months,Crypto mixer usage — sanctioned wallet address match — possible terrorist financing link
+11/04/2025,58000.0,Wire Transfer,General Kwame Asante,Ghana,Pacific Horizon Fund,Cayman Islands,PEP (Politically Exposed),Pending Re-verification,10+ times,< 6 months,Military PEP routing large funds to offshore fund — no legitimate source of wealth
+14/04/2025,29000.0,Cash Deposit,Falcon Peak Ventures,Panama,Falcon Peak Ventures,British Virgin Islands,Shell Company / Holding,Not Verified,10+ times,< 6 months,Shell-to-shell cash placement — placement stage money laundering suspected
+17/04/2025,95000.0,International Transfer,Crescent Moon Trading,Syria,Horizon Logistics GmbH,Germany,Corporate,Not Verified,5-10 times,< 6 months,Sanctioned Syrian entity transacting via EU corridor — IMMEDIATE BLOCK AND REPORT
+20/04/2025,41000.0,Wire Transfer,Minister Paulo Abreu,Panama,Paradise Residences Ltd,British Virgin Islands,PEP (Politically Exposed),Not Verified,5-10 times,< 6 months,Cabinet-level PEP purchasing offshore real estate — identity unverified — file SAR
